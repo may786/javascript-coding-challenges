@@ -1,0 +1,1 @@
+{"name":"javascript-coding-challenges","private":true,"type":"module","scripts":{"test":"node --test"},"engines":{"node":">=20"}}
