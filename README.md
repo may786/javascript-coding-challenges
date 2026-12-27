@@ -30,3 +30,15 @@ Node.js 20+; no dependencies. Run `npm test`.
 | Debounce | Latest scheduled callback | O(1) per call |
 
 See `src/solutions.js` and `test/solutions.test.js`. Complexity assumes standard hash-map behavior and ignores BigInt digit growth. Unicode processing is by code point, not grapheme. Concurrent map preserves order and rejects on errors but cannot cancel already-running work.
+
+## Continuous integration
+
+[![CI](https://github.com/may786/javascript-coding-challenges/actions/workflows/ci.yml/badge.svg)](https://github.com/may786/javascript-coding-challenges/actions/workflows/ci.yml)
+
+The GitHub Actions workflow is configured for pushes, pull requests and manual runs. To reproduce the automated verification locally after satisfying the setup prerequisites:
+
+```sh
+npm test
+```
+
+A configured workflow is not evidence that a run succeeded; check the Actions tab for the latest result. This repository is a portfolio demonstration, not a production deployment.
